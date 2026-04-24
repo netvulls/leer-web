@@ -33,7 +33,7 @@ add dont-require-permissions=no name=leer-web owner=admin policy=\
     \n\r\
     \n:local zona [:pick \$cmd (\$posZona + 1) [:len \$cmd]]\r\
     \n\r\
-    \n:if (\$zona = \"@LAROSITA\") do={\r\
+    \n:if (\$zona = \"@ELPUENTE\") do={\r\
     \n\r\
     \n    :set cmd [:pick \$cmd 0 \$posZona]\r\
     \n    :local nombre [:pick \$cmd 8 [:len \$cmd]]\r\
@@ -52,7 +52,7 @@ add dont-require-permissions=no name=leer-web owner=admin policy=\
     bre) keep-result=no\r\
     \n\r\
     \n        /tool fetch url=(\"https://mistyrose-tapir-587129.hostingersite.\
-    com/netvulls_panel/clear.php\?zona=LAROSITA\") keep-result=no\r\
+    com/netvulls_panel/clear.php\?zona=ELPUENTE\") keep-result=no\r\
     \n\r\
     \n        :return\r\
     \n    }\r\
@@ -64,5 +64,5 @@ add dont-require-permissions=no name=leer-web owner=admin policy=\
     \n    :log warning (\"OK: \" . \$nombre)\r\
     \n\r\
     \n    /tool fetch url=(\"https://mistyrose-tapir-587129.hostingersite.com/\
-    netvulls_panel/clear.php\?zona=LAROSITA\") keep-result=no\r\
+    netvulls_panel/clear.php\?zona=ELPUENTE\") keep-result=no\r\
     \n}"
